@@ -180,7 +180,7 @@ class Application:
         self.spinboxWidthRes = tk.Spinbox(window, from_=1, to=self.inputWidth, increment=1, textvariable=self.varWidthRes)
         self.spinboxWidthRes.grid(column=6, columnspan=2, row=11, sticky='ew')
         
-        self.textHeightRes = tk.Label(window, text='Horizontal resolution :')
+        self.textHeightRes = tk.Label(window, text='Vertical resolution :')
         self.textHeightRes.grid(column=8, row=10)
 
         self.spinboxHeightRes = tk.Spinbox(window, from_=1, to=self.inputHeight, increment=1, textvariable=self.varHeightRes)
